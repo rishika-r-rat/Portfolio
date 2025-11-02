@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me - Rishika Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+  <div class="back-btn"><a href="index.html">&#8592; Back</a></div>
+
+  <h1>Get in Touch</h1>
+  <p>If you have any questions or opportunities, feel free to contact me directly.</p>
+
+  <!-- ✅ Contact Button -->
+  <button id="contactBtn" class="contact-btn">Contact Me</button>
+
+  <!-- ✅ Popup Contact Form -->
+  <div id="contactForm" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2>Send a Message</h2>
+      <form action="https://formspree.io/f/your_form_id" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Write your message..." required></textarea>
+        <button type="submit" class="send-btn">Send Message</button>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+
+   
+</body>
+</html>
